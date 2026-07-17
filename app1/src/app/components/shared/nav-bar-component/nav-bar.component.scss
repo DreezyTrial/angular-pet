@@ -1,0 +1,21 @@
+:host {
+  height: 100%;
+}
+
+.dashboard-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.dashboard-content {
+  flex: 1;
+}
+
+.p-avatar {
+  cursor: pointer;
+}
+.p-avatar:hover {
+  color: #df2121;
+  filter: drop-shadow(0 0 5px rgba(161, 3, 3, 0.7));
+}
